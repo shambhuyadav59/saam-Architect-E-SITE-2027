@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0C0C0B;
+  --color-primary-dark: #141413;
+  --color-studio-black: #0E0E0D;
+  --color-brand-steel: #4A6FA5;
+  --color-brand-steel-soft: #8EAAD2;
+  --color-brand-gold: #C9A84C;
+  --color-brand-gold-light: #DFC378;
+  --color-brand-cream: #F5F1EA;
+  --color-brand-ivory: #F7F4EF;
+  --color-brand-muted: #8E8980;
+}
+
+/* Base resets & optical luxury typography */
+html {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #0C0C0B;
+  color: #F7F4EF;
+  scroll-behavior: smooth;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-serif, .font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Ultra-Thin Champagne Gold Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0C0C0B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 168, 76, 0.55);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A84C;
+}
+
+/* Luxury Underline Architectural Form Inputs */
+.input-luxury {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(247, 244, 239, 0.2);
+  border-radius: 0;
+  padding: 0.85rem 0;
+  color: #F7F4EF;
+  width: 100%;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  transition: border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.input-luxury:focus {
+  outline: none;
+  border-bottom: 1px solid #C9A84C;
+}
+
+.input-luxury::placeholder {
+  color: #8E8980;
+  opacity: 0.7;
+}
+
+/* Editorial Glass Surfaces */
+.glass-panel {
+  background: rgba(14, 14, 13, 0.78);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+}
+
+.glass-panel-subtle {
+  background: rgba(18, 18, 17, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Architectural Curtain-Sweep Button Effect */
+.btn-gold-shimmer {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-gold-shimmer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 75%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.32),
+    transparent
+  );
+  transform: skewX(-22deg);
+  transition: left 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-gold-shimmer:hover::before {
+  left: 145%;
+}
+
+/* Subtle Architectural Paper Grain */
+.luxury-noise {
+  background-image: radial-gradient(rgba(201, 168, 76, 0.04) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

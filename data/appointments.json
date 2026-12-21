@@ -1,0 +1,52 @@
+[
+  {
+    "id": "bk_1790575811547_1353",
+    "referenceId": "SAAM-2026-1353",
+    "engagementType": "Initial Design Consultation (60 min)",
+    "durationMinutes": 60,
+    "date": "2026-09-29",
+    "timeSlot": "02:00 PM",
+    "timeZone": "Asia/Kathmandu (UTC +5:45)",
+    "fullName": "Devendra Adhikari",
+    "phone": "+977 9851213911",
+    "email": "devendra@example.com",
+    "projectLocation": "Janakpurdham",
+    "projectType": "Residential",
+    "description": "Courtyard manor on 3 ropani plot.",
+    "referralSource": "Direct Inquiry",
+    "status": "confirmed",
+    "createdAt": "2026-09-28T06:10:11.548Z",
+    "googleCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%5BSAAM%5D%20Consultation%20%E2%80%94%20Devendra%20Adhikari&dates=20260929T140000/20260929T150000&details=SAAM%20ARCHITECT%20PVT.%20LTD.%20%E2%80%94%20APPOINTMENT%20CONFIRMATION%0AReference%3A%20SAAM-2026-1353%0AEngagement%3A%20Initial%20Design%20Consultation%20(60%20min)%0AClient%3A%20Devendra%20Adhikari%0APhone%3A%20%2B977%209851213911%0AEmail%3A%20devendra%40example.com%0AProject%20Location%3A%20Janakpurdham%0AProject%20Type%3A%20Residential%0A%0AClient%20Notes%3A%0ACourtyard%20manor%20on%203%20ropani%20plot.%0A%0AStudio%3A%20Pidari%20Chowk%2C%20Janakpurdham%2C%20Nepal%0ADirect%20Line%3A%20%2B977%209851213911%20%7C%20architectsaam%40gmail.com&location=Saam%20Architect%20Studio%2C%20Pidari%20Chowk%2C%20Janakpurdham%2C%20Nepal%20%2F%20Google%20Meet&ctz=Asia%2FKathmandu",
+    "icsData": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Saam Architect Pvt. Ltd.//Appointment Booking//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:REQUEST\r\nBEGIN:VEVENT\r\nUID:saam-consultation-bk_1790575811547_1353@saamarchitect.com.np\r\nDTSTAMP:20260928T061011Z\r\nDTSTART;TZID=Asia/Kathmandu:20260929T140000\r\nDTEND;TZID=Asia/Kathmandu:20260929T150000\r\nSUMMARY:[SAAM] Consultation — Devendra Adhikari\r\nDESCRIPTION:SAAM ARCHITECT PVT. LTD. — APPOINTMENT CONFIRMATION\\nReference: SAAM-2026-1353\\nEngagement: Initial Design Consultation (60 min)\\nClient: Devendra Adhikari\\nPhone: +977 9851213911\\nEmail: devendra@example.com\\nProject Location: Janakpurdham\\nProject Type: Residential\\n\\nClient Notes:\\nCourtyard manor on 3 ropani plot.\\n\\nStudio: Pidari Chowk, Janakpurdham, Nepal\\nDirect Line: +977 9851213911 | architectsaam@gmail.com\r\nLOCATION:Saam Architect Studio, Pidari Chowk, Janakpurdham, Nepal / Google Meet\r\nORGANIZER;CN=\"Saam Architect Studio\":mailto:architectsaam@gmail.com\r\nATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;CN=Devendra Adhikari:mailto:devendra@example.com\r\nSTATUS:CONFIRMED\r\nBEGIN:VALARM\r\nTRIGGER:-PT24H\r\nACTION:DISPLAY\r\nDESCRIPTION:Reminder: Saam Architect Consultation in 24 Hours\r\nEND:VALARM\r\nBEGIN:VALARM\r\nTRIGGER:-PT30M\r\nACTION:DISPLAY\r\nDESCRIPTION:Reminder: Saam Architect Consultation in 30 Minutes\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR",
+    "emailNotification": {
+      "clientSubject": "Confirmed: Saam Architect Consultation [SAAM-2026-1353]",
+      "studioNotificationRecipient": "architectsaam@gmail.com",
+      "sentAt": "2026-09-28T06:10:11.548Z"
+    }
+  },
+  {
+    "id": "demo-1",
+    "referenceId": "SAAM-2026-8821",
+    "engagementType": "Initial Design Consultation",
+    "durationMinutes": 60,
+    "date": "2026-09-29",
+    "timeSlot": "11:30 AM",
+    "timeZone": "Asia/Kathmandu (UTC +5:45)",
+    "fullName": "Vikramaditya Singhania",
+    "phone": "+977 9812345678",
+    "email": "vikram.singhania@example.com",
+    "projectLocation": "Kathmandu, Bagmati",
+    "projectType": "Residential",
+    "description": "Neo-classical private manor on 4 ropani plot with central courtyard and columned portico.",
+    "referralSource": "Architectural Digest / Portfolio",
+    "status": "confirmed",
+    "createdAt": "2026-09-28T06:09:54.860Z",
+    "googleCalendarUrl": "https://calendar.google.com",
+    "icsData": "",
+    "emailNotification": {
+      "clientSubject": "Confirmed: Saam Architect Consultation [SAAM-2026-8821]",
+      "studioNotificationRecipient": "architectsaam@gmail.com",
+      "sentAt": "2026-09-28T06:09:54.860Z"
+    }
+  }
+]
